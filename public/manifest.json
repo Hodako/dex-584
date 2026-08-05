@@ -1,0 +1,15 @@
+{
+  "name": "UBL Digital",
+  "short_name": "UBL Digital",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00428c",
+  "theme_color": "#00428c"
+}
