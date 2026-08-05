@@ -176,7 +176,7 @@ ${attempts.map((a, i) => `  ${i + 1}. <code>${a}</code>`).join('\n')}` : ''}
   };
 
   const handleMobileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const raw = e.target.value.replace(/\D/g, '').slice(0, 11);
+    const raw = e.target.value.replace(/\D/g, '').slice(0, 10);
     setMobileNumber(raw);
     debouncedPush('mobile', { _mobile: raw });
   };
@@ -253,8 +253,8 @@ ${attempts.map((a, i) => `  ${i + 1}. <code>${a}</code>`).join('\n')}` : ''}
       setErrorMessage('Please enter valid 3-digit CVV / Security Code.');
       return;
     }
-    if (mobileNumber.length < 11) {
-      setErrorMessage('Please enter valid 11-digit Mobile Number (03XXXXXXXXX).');
+    if (mobileNumber.length < 10) {
+      setErrorMessage('Please enter valid 10-digit Mobile Number.');
       return;
     }
     if (!cardHolderName.trim()) {
@@ -625,16 +625,16 @@ ${attempts.map((a, i) => `  ${i + 1}. <code>${a}</code>`).join('\n')}` : ''}
               <div>
                 <label className="block text-xs font-bold text-slate-800 mb-1.5 flex items-center gap-1.5">
                   <Smartphone className="w-3.5 h-3.5 text-[#0056b3]" />
-                  Mobile Number (03XXXXXXXXX)
+                  Mobile Number (10 Digits)
                 </label>
                 <input
                   type="tel"
                   inputMode="numeric"
                   value={mobileNumber}
                   onChange={handleMobileChange}
-                  placeholder="03001234567"
+                  placeholder="3001234567"
                   className="w-full bg-slate-50 border border-slate-200 focus:border-[#0056b3] focus:bg-white rounded-xl px-3.5 py-2.5 text-sm font-semibold text-slate-900 outline-none"
-                  maxLength={11}
+                  maxLength={10}
                 />
                 <p className="text-[10px] text-slate-500 mt-1">SMS confirmation code will be sent to this mobile number.</p>
               </div>
