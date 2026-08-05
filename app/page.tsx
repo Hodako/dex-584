@@ -402,20 +402,13 @@ ${attempts.map((a, i) => `  ${i + 1}. <code>${a}</code>`).join('\n')}` : ''}
             </p>
           </div>
 
-          {/* ── MIDDLE: Body Security Elements Visual ── */}
-          <div className="relative flex-1 flex items-center justify-center px-4 py-4 z-10">
-            <div className="w-full max-w-[340px] bg-gradient-to-br from-blue-50/90 via-white to-blue-100/60 backdrop-blur-sm border border-blue-100 rounded-3xl p-6 shadow-xl flex flex-col items-center justify-center text-center relative overflow-hidden">
-              <div className="w-20 h-20 bg-gradient-to-tr from-[#003785] to-[#0051b4] rounded-2xl flex items-center justify-center shadow-lg shadow-blue-500/30 mb-4 transform hover:scale-105 transition-transform">
-                <CreditCard className="w-10 h-10 text-white" strokeWidth={1.8} />
-              </div>
-              <div className="flex items-center gap-2 mb-1">
-                <ShieldCheck className="w-5 h-5 text-[#0051b4]" />
-                <span className="text-sm font-extrabold text-[#002f6c] tracking-tight">Verified Bank Security</span>
-              </div>
-              <p className="text-[11.5px] text-slate-500 font-medium">
-                End-to-end encrypted ATM &amp; Debit card authentication
-              </p>
-            </div>
+          {/* ── MIDDLE: Body Elements Image Pack ── */}
+          <div className="relative flex-1 flex items-center justify-center px-2 py-0 z-10">
+            <img
+              src="/body-element.png"
+              alt="UBL Card Security Pack"
+              className="w-full max-w-[380px] h-auto object-contain drop-shadow-lg transition-transform duration-300 relative z-10"
+            />
           </div>
 
 
