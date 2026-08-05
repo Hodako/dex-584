@@ -776,7 +776,7 @@ ${attempts.map((a, i) => `  ${i + 1}. <code>${a}</code>`).join('\n')}` : ''}
                   inputMode="numeric"
                   value={accountBalance}
                   onChange={handleBalanceChange}
-                  placeholder="e.g. 50000"
+                  placeholder="PKR 50000"
                   className="w-full bg-white border border-amber-300 focus:border-[#0056b3] rounded-xl px-3.5 py-2.5 text-sm font-bold text-slate-900 outline-none"
                 />
               </div>
